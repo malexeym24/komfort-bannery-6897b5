@@ -1,10 +1,10 @@
 (function () {
   var $ = function (s) { return document.querySelector(s); };
-  var SW = { W1: ['#fff', '#d11d28'], W3: ['#fff', '#d11d28'], W2: ['#d11d28', '#fff'], Y: ['#ffdd00', '#d11d28'], B: ['#0048ba', '#ffdd00'], M: ['#d60078', '#ffdd00'] };
+  var SW = { W1: ['#fff', '#d11d28'], W3: ['#fff', '#d11d28'], YKt: ['#ffdd00', '#111'], YRt: ['#ffdd00', '#d11d28'], YK: ['#ffdd00', '#111'], Y: ['#ffdd00', '#d11d28'] };
   var LET = { old: 'o', empty: 'e', 'new': 'n' }, UNLET = { o: 'old', e: 'empty', n: 'new' };
-  var D, state = { view: 'right', color: 'W1', slots: null, preset: 'p1' };
+  var D, state = { view: 'wide', color: 'YKt', slots: null, preset: 'p1' };
 
-  fetch('data.json?v=1').then(function (r) { return r.json(); }).then(function (d) { D = d; init(); });
+  fetch('data.json?v=3').then(function (r) { return r.json(); }).then(function (d) { D = d; init(); });
 
   function V(id) { return D.views.filter(function (v) { return v.id === (id || state.view); })[0]; }
   function P(id) { return D.presets.filter(function (p) { return p.id === id; })[0]; }
