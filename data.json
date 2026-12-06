@@ -1,0 +1,893 @@
+{
+ "updated": "Макеты от 06.12.2026. Фото фасада 2024 года.",
+ "colors": [
+  {
+   "id": "W1",
+   "label": "Белый + красный"
+  },
+  {
+   "id": "W3",
+   "label": "Белый в красно-белой ленте"
+  },
+  {
+   "id": "W2",
+   "label": "Красный + белый"
+  },
+  {
+   "id": "Y",
+   "label": "Жёлтый + красный"
+  },
+  {
+   "id": "B",
+   "label": "Синий + жёлтый"
+  },
+  {
+   "id": "M",
+   "label": "Малиновый + жёлтый"
+  }
+ ],
+ "slots": [
+  {
+   "id": "kraski",
+   "label": "Краски",
+   "size": "6,10 x 2,55 м",
+   "canNew": false
+  },
+  {
+   "id": "posuda",
+   "label": "Посуда",
+   "size": "6,65 x 2,25 м",
+   "canNew": false
+  },
+  {
+   "id": "mebel",
+   "label": "Мебель / Замки",
+   "size": "10,55 x 2,46 м",
+   "canNew": true
+  },
+  {
+   "id": "svet",
+   "label": "Свет",
+   "size": "4,40 x 2,55 м",
+   "canNew": true
+  },
+  {
+   "id": "santeh",
+   "label": "Сантехника",
+   "size": "около 4,30 x 2,47 м",
+   "canNew": true
+  }
+ ],
+ "presets": [
+  {
+   "id": "p1",
+   "rank": 1,
+   "title": "Два новых в центре, боковые сняты",
+   "text": "Новые баннеры на местах «Мебель / Замки» и «Свет», «Посуду» и «Сантехнику» снимаем. Новое пятно у входа, рядом ничего не отвлекает.",
+   "slots": {
+    "kraski": "old",
+    "posuda": "empty",
+    "mebel": "new",
+    "svet": "new",
+    "santeh": "empty"
+   }
+  },
+  {
+   "id": "p2",
+   "rank": 2,
+   "title": "Большой в центре + справа вместо «Сантехники»",
+   "text": "Новый большой по центру и новый малый справа от входа на месте «Сантехники». «Свет» и «Посуду» снимаем.",
+   "slots": {
+    "kraski": "old",
+    "posuda": "empty",
+    "mebel": "new",
+    "svet": "empty",
+    "santeh": "new"
+   }
+  },
+  {
+   "id": "p3",
+   "rank": 3,
+   "title": "Один большой в центре",
+   "text": "Только один новый баннер 10,55 м по центру, остальные рядом снимаем. Дешевле всего.",
+   "slots": {
+    "kraski": "old",
+    "posuda": "empty",
+    "mebel": "new",
+    "svet": "empty",
+    "santeh": "empty"
+   }
+  },
+  {
+   "id": "p4",
+   "rank": 4,
+   "title": "Новые в центре, боковые остаются",
+   "text": "Меняем только центр, «Посуда» и «Сантехника» висят как сейчас. Для сравнения: новые теряются среди старых.",
+   "slots": {
+    "kraski": "old",
+    "posuda": "old",
+    "mebel": "new",
+    "svet": "new",
+    "santeh": "old"
+   }
+  },
+  {
+   "id": "p0",
+   "rank": 0,
+   "title": "Как сейчас",
+   "text": "Баннеры 2024 года.",
+   "slots": {
+    "kraski": "old",
+    "posuda": "old",
+    "mebel": "old",
+    "svet": "old",
+    "santeh": "old"
+   }
+  }
+ ],
+ "views": [
+  {
+   "id": "front",
+   "label": "Фронтально",
+   "note": "Фото апреля 2024, стена ещё без баннеров: баннеры 2024 года наложены по файлам печати",
+   "base": "img/base_front.jpg",
+   "W": 2000,
+   "H": 512,
+   "slots": {
+    "posuda": {
+     "old": {
+      "src": "layers/front_posuda_old.webp",
+      "x": 145,
+      "y": 222,
+      "w": 320,
+      "h": 115
+     }
+    },
+    "mebel": {
+     "old": {
+      "src": "layers/front_mebel_old.webp",
+      "x": 503,
+      "y": 207,
+      "w": 532,
+      "h": 128
+     },
+     "new_W1": {
+      "src": "layers/front_mebel_new_W1.webp",
+      "x": 499,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_W3": {
+      "src": "layers/front_mebel_new_W3.webp",
+      "x": 499,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_W2": {
+      "src": "layers/front_mebel_new_W2.webp",
+      "x": 499,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_Y": {
+      "src": "layers/front_mebel_new_Y.webp",
+      "x": 499,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_B": {
+      "src": "layers/front_mebel_new_B.webp",
+      "x": 499,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_M": {
+      "src": "layers/front_mebel_new_M.webp",
+      "x": 499,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     }
+    },
+    "svet": {
+     "old": {
+      "src": "layers/front_svet_old.webp",
+      "x": 1050,
+      "y": 205,
+      "w": 225,
+      "h": 132
+     },
+     "new_W1": {
+      "src": "layers/front_svet_new_W1.webp",
+      "x": 1049,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_W3": {
+      "src": "layers/front_svet_new_W3.webp",
+      "x": 1049,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_W2": {
+      "src": "layers/front_svet_new_W2.webp",
+      "x": 1049,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_Y": {
+      "src": "layers/front_svet_new_Y.webp",
+      "x": 1049,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_B": {
+      "src": "layers/front_svet_new_B.webp",
+      "x": 1049,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_M": {
+      "src": "layers/front_svet_new_M.webp",
+      "x": 1049,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     }
+    },
+    "santeh": {
+     "old": {
+      "src": "layers/front_santeh_old.webp",
+      "x": 1370,
+      "y": 205,
+      "w": 210,
+      "h": 128
+     },
+     "new_W1": {
+      "src": "layers/front_santeh_new_W1.webp",
+      "x": 1369,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_W3": {
+      "src": "layers/front_santeh_new_W3.webp",
+      "x": 1369,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_W2": {
+      "src": "layers/front_santeh_new_W2.webp",
+      "x": 1369,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_Y": {
+      "src": "layers/front_santeh_new_Y.webp",
+      "x": 1369,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_B": {
+      "src": "layers/front_santeh_new_B.webp",
+      "x": 1369,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_M": {
+      "src": "layers/front_santeh_new_M.webp",
+      "x": 1369,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     }
+    }
+   },
+   "gain": [
+    1.019,
+    1.019,
+    1.019
+   ],
+   "occ": {
+    "src": "layers/front_occ.webp",
+    "x": 0,
+    "y": 144,
+    "w": 1629,
+    "h": 222
+   }
+  },
+  {
+   "id": "wide",
+   "label": "Общий план с «Магнитом»",
+   "note": "Реальное фото июля 2024",
+   "base": "img/base_wide.jpg",
+   "W": 1800,
+   "H": 671,
+   "slots": {
+    "kraski": {
+     "empty": {
+      "src": "layers/wide_kraski_empty.webp",
+      "x": 322,
+      "y": 375,
+      "w": 72,
+      "h": 94
+     }
+    },
+    "posuda": {
+     "empty": {
+      "src": "layers/wide_posuda_empty.webp",
+      "x": 410,
+      "y": 376,
+      "w": 94,
+      "h": 95
+     }
+    },
+    "mebel": {
+     "empty": {
+      "src": "layers/wide_mebel_empty.webp",
+      "x": 509,
+      "y": 337,
+      "w": 235,
+      "h": 138
+     },
+     "new_W1": {
+      "src": "layers/wide_mebel_new_W1.webp",
+      "x": 511,
+      "y": 339,
+      "w": 231,
+      "h": 134
+     },
+     "new_W3": {
+      "src": "layers/wide_mebel_new_W3.webp",
+      "x": 511,
+      "y": 339,
+      "w": 231,
+      "h": 134
+     },
+     "new_W2": {
+      "src": "layers/wide_mebel_new_W2.webp",
+      "x": 511,
+      "y": 339,
+      "w": 231,
+      "h": 134
+     },
+     "new_Y": {
+      "src": "layers/wide_mebel_new_Y.webp",
+      "x": 511,
+      "y": 339,
+      "w": 231,
+      "h": 134
+     },
+     "new_B": {
+      "src": "layers/wide_mebel_new_B.webp",
+      "x": 511,
+      "y": 339,
+      "w": 231,
+      "h": 134
+     },
+     "new_M": {
+      "src": "layers/wide_mebel_new_M.webp",
+      "x": 511,
+      "y": 339,
+      "w": 231,
+      "h": 134
+     }
+    },
+    "svet": {
+     "empty": {
+      "src": "layers/wide_svet_empty.webp",
+      "x": 745,
+      "y": 312,
+      "w": 153,
+      "h": 166
+     },
+     "new_W1": {
+      "src": "layers/wide_svet_new_W1.webp",
+      "x": 747,
+      "y": 314,
+      "w": 149,
+      "h": 162
+     },
+     "new_W3": {
+      "src": "layers/wide_svet_new_W3.webp",
+      "x": 747,
+      "y": 314,
+      "w": 149,
+      "h": 162
+     },
+     "new_W2": {
+      "src": "layers/wide_svet_new_W2.webp",
+      "x": 747,
+      "y": 314,
+      "w": 149,
+      "h": 162
+     },
+     "new_Y": {
+      "src": "layers/wide_svet_new_Y.webp",
+      "x": 747,
+      "y": 314,
+      "w": 149,
+      "h": 162
+     },
+     "new_B": {
+      "src": "layers/wide_svet_new_B.webp",
+      "x": 747,
+      "y": 314,
+      "w": 149,
+      "h": 162
+     },
+     "new_M": {
+      "src": "layers/wide_svet_new_M.webp",
+      "x": 747,
+      "y": 314,
+      "w": 149,
+      "h": 162
+     }
+    },
+    "santeh": {
+     "empty": {
+      "src": "layers/wide_santeh_empty.webp",
+      "x": 957,
+      "y": 279,
+      "w": 229,
+      "h": 204
+     },
+     "new_W1": {
+      "src": "layers/wide_santeh_new_W1.webp",
+      "x": 959,
+      "y": 281,
+      "w": 225,
+      "h": 200
+     },
+     "new_W3": {
+      "src": "layers/wide_santeh_new_W3.webp",
+      "x": 959,
+      "y": 281,
+      "w": 225,
+      "h": 200
+     },
+     "new_W2": {
+      "src": "layers/wide_santeh_new_W2.webp",
+      "x": 959,
+      "y": 281,
+      "w": 225,
+      "h": 200
+     },
+     "new_Y": {
+      "src": "layers/wide_santeh_new_Y.webp",
+      "x": 959,
+      "y": 281,
+      "w": 225,
+      "h": 200
+     },
+     "new_B": {
+      "src": "layers/wide_santeh_new_B.webp",
+      "x": 959,
+      "y": 281,
+      "w": 225,
+      "h": 200
+     },
+     "new_M": {
+      "src": "layers/wide_santeh_new_M.webp",
+      "x": 959,
+      "y": 281,
+      "w": 225,
+      "h": 200
+     }
+    }
+   },
+   "gain": [
+    0.887,
+    0.887,
+    0.887
+   ],
+   "occ": {
+    "src": "layers/wide_occ.webp",
+    "x": 357,
+    "y": 272,
+    "w": 608,
+    "h": 222
+   }
+  },
+  {
+   "id": "right",
+   "label": "Под углом справа",
+   "note": "Реальное фото июля 2024",
+   "base": "img/base_right.jpg",
+   "W": 2000,
+   "H": 1000,
+   "slots": {
+    "kraski": {
+     "empty": {
+      "src": "layers/right_kraski_empty.webp",
+      "x": 118,
+      "y": 476,
+      "w": 119,
+      "h": 126
+     }
+    },
+    "posuda": {
+     "empty": {
+      "src": "layers/right_posuda_empty.webp",
+      "x": 267,
+      "y": 474,
+      "w": 161,
+      "h": 134
+     }
+    },
+    "mebel": {
+     "empty": {
+      "src": "layers/right_mebel_empty.webp",
+      "x": 430,
+      "y": 418,
+      "w": 447,
+      "h": 194
+     },
+     "new_W1": {
+      "src": "layers/right_mebel_new_W1.webp",
+      "x": 435,
+      "y": 420,
+      "w": 437,
+      "h": 191
+     },
+     "new_W3": {
+      "src": "layers/right_mebel_new_W3.webp",
+      "x": 435,
+      "y": 420,
+      "w": 437,
+      "h": 191
+     },
+     "new_W2": {
+      "src": "layers/right_mebel_new_W2.webp",
+      "x": 435,
+      "y": 420,
+      "w": 437,
+      "h": 191
+     },
+     "new_Y": {
+      "src": "layers/right_mebel_new_Y.webp",
+      "x": 435,
+      "y": 420,
+      "w": 437,
+      "h": 191
+     },
+     "new_B": {
+      "src": "layers/right_mebel_new_B.webp",
+      "x": 435,
+      "y": 420,
+      "w": 437,
+      "h": 191
+     },
+     "new_M": {
+      "src": "layers/right_mebel_new_M.webp",
+      "x": 435,
+      "y": 420,
+      "w": 437,
+      "h": 191
+     }
+    },
+    "svet": {
+     "empty": {
+      "src": "layers/right_svet_empty.webp",
+      "x": 880,
+      "y": 383,
+      "w": 287,
+      "h": 233
+     },
+     "new_W1": {
+      "src": "layers/right_svet_new_W1.webp",
+      "x": 883,
+      "y": 386,
+      "w": 281,
+      "h": 228
+     },
+     "new_W3": {
+      "src": "layers/right_svet_new_W3.webp",
+      "x": 883,
+      "y": 386,
+      "w": 281,
+      "h": 228
+     },
+     "new_W2": {
+      "src": "layers/right_svet_new_W2.webp",
+      "x": 883,
+      "y": 386,
+      "w": 281,
+      "h": 228
+     },
+     "new_Y": {
+      "src": "layers/right_svet_new_Y.webp",
+      "x": 883,
+      "y": 386,
+      "w": 281,
+      "h": 228
+     },
+     "new_B": {
+      "src": "layers/right_svet_new_B.webp",
+      "x": 883,
+      "y": 386,
+      "w": 281,
+      "h": 228
+     },
+     "new_M": {
+      "src": "layers/right_svet_new_M.webp",
+      "x": 883,
+      "y": 386,
+      "w": 281,
+      "h": 228
+     }
+    },
+    "santeh": {
+     "empty": {
+      "src": "layers/right_santeh_empty.webp",
+      "x": 1291,
+      "y": 331,
+      "w": 466,
+      "h": 296
+     },
+     "new_W1": {
+      "src": "layers/right_santeh_new_W1.webp",
+      "x": 1296,
+      "y": 335,
+      "w": 456,
+      "h": 289
+     },
+     "new_W3": {
+      "src": "layers/right_santeh_new_W3.webp",
+      "x": 1296,
+      "y": 335,
+      "w": 456,
+      "h": 289
+     },
+     "new_W2": {
+      "src": "layers/right_santeh_new_W2.webp",
+      "x": 1296,
+      "y": 335,
+      "w": 456,
+      "h": 289
+     },
+     "new_Y": {
+      "src": "layers/right_santeh_new_Y.webp",
+      "x": 1296,
+      "y": 335,
+      "w": 456,
+      "h": 289
+     },
+     "new_B": {
+      "src": "layers/right_santeh_new_B.webp",
+      "x": 1296,
+      "y": 335,
+      "w": 456,
+      "h": 289
+     },
+     "new_M": {
+      "src": "layers/right_santeh_new_M.webp",
+      "x": 1296,
+      "y": 335,
+      "w": 456,
+      "h": 289
+     }
+    }
+   },
+   "gain": [
+    0.827,
+    0.827,
+    0.827
+   ],
+   "occ": {
+    "src": "layers/right_occ.webp",
+    "x": 193,
+    "y": 307,
+    "w": 1102,
+    "h": 357
+   }
+  },
+  {
+   "id": "left",
+   "label": "Под углом слева",
+   "note": "Реальное фото июля 2024",
+   "base": "img/base_left.jpg",
+   "W": 1600,
+   "H": 710,
+   "slots": {
+    "kraski": {
+     "empty": {
+      "src": "layers/left_kraski_empty.webp",
+      "x": 246,
+      "y": 406,
+      "w": 106,
+      "h": 138
+     }
+    },
+    "posuda": {
+     "empty": {
+      "src": "layers/left_posuda_empty.webp",
+      "x": 377,
+      "y": 407,
+      "w": 138,
+      "h": 140
+     }
+    },
+    "mebel": {
+     "empty": {
+      "src": "layers/left_mebel_empty.webp",
+      "x": 527,
+      "y": 351,
+      "w": 351,
+      "h": 201
+     },
+     "new_W1": {
+      "src": "layers/left_mebel_new_W1.webp",
+      "x": 530,
+      "y": 353,
+      "w": 345,
+      "h": 197
+     },
+     "new_W3": {
+      "src": "layers/left_mebel_new_W3.webp",
+      "x": 530,
+      "y": 353,
+      "w": 345,
+      "h": 197
+     },
+     "new_W2": {
+      "src": "layers/left_mebel_new_W2.webp",
+      "x": 530,
+      "y": 353,
+      "w": 345,
+      "h": 197
+     },
+     "new_Y": {
+      "src": "layers/left_mebel_new_Y.webp",
+      "x": 530,
+      "y": 353,
+      "w": 345,
+      "h": 197
+     },
+     "new_B": {
+      "src": "layers/left_mebel_new_B.webp",
+      "x": 530,
+      "y": 353,
+      "w": 345,
+      "h": 197
+     },
+     "new_M": {
+      "src": "layers/left_mebel_new_M.webp",
+      "x": 530,
+      "y": 353,
+      "w": 345,
+      "h": 197
+     }
+    },
+    "svet": {
+     "empty": {
+      "src": "layers/left_svet_empty.webp",
+      "x": 881,
+      "y": 316,
+      "w": 225,
+      "h": 240
+     },
+     "new_W1": {
+      "src": "layers/left_svet_new_W1.webp",
+      "x": 883,
+      "y": 319,
+      "w": 221,
+      "h": 235
+     },
+     "new_W3": {
+      "src": "layers/left_svet_new_W3.webp",
+      "x": 883,
+      "y": 319,
+      "w": 221,
+      "h": 235
+     },
+     "new_W2": {
+      "src": "layers/left_svet_new_W2.webp",
+      "x": 883,
+      "y": 319,
+      "w": 221,
+      "h": 235
+     },
+     "new_Y": {
+      "src": "layers/left_svet_new_Y.webp",
+      "x": 883,
+      "y": 319,
+      "w": 221,
+      "h": 235
+     },
+     "new_B": {
+      "src": "layers/left_svet_new_B.webp",
+      "x": 883,
+      "y": 319,
+      "w": 221,
+      "h": 235
+     },
+     "new_M": {
+      "src": "layers/left_svet_new_M.webp",
+      "x": 883,
+      "y": 319,
+      "w": 221,
+      "h": 235
+     }
+    },
+    "santeh": {
+     "empty": {
+      "src": "layers/left_santeh_empty.webp",
+      "x": 1200,
+      "y": 263,
+      "w": 341,
+      "h": 299
+     },
+     "new_W1": {
+      "src": "layers/left_santeh_new_W1.webp",
+      "x": 1204,
+      "y": 267,
+      "w": 333,
+      "h": 292
+     },
+     "new_W3": {
+      "src": "layers/left_santeh_new_W3.webp",
+      "x": 1204,
+      "y": 267,
+      "w": 333,
+      "h": 292
+     },
+     "new_W2": {
+      "src": "layers/left_santeh_new_W2.webp",
+      "x": 1204,
+      "y": 267,
+      "w": 333,
+      "h": 292
+     },
+     "new_Y": {
+      "src": "layers/left_santeh_new_Y.webp",
+      "x": 1204,
+      "y": 267,
+      "w": 333,
+      "h": 292
+     },
+     "new_B": {
+      "src": "layers/left_santeh_new_B.webp",
+      "x": 1204,
+      "y": 267,
+      "w": 333,
+      "h": 292
+     },
+     "new_M": {
+      "src": "layers/left_santeh_new_M.webp",
+      "x": 1204,
+      "y": 267,
+      "w": 333,
+      "h": 292
+     }
+    }
+   },
+   "gain": [
+    0.877,
+    0.877,
+    0.877
+   ],
+   "occ": {
+    "src": "layers/left_occ.webp",
+    "x": 301,
+    "y": 251,
+    "w": 906,
+    "h": 313
+   }
+  }
+ ]
+}
