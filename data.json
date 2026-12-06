@@ -286,6 +286,185 @@
    }
   },
   {
+   "id": "pano",
+   "label": "Панорама: «Краски» - «Комфорт» - «Магнит»",
+   "note": "Склеено из двух фото 07.04.2024, баннеров ещё нет (на месте «Красок» висел «Престиж»): баннеры 2024 года наложены по файлам печати",
+   "base": "img/base_pano.jpg",
+   "W": 2675,
+   "H": 512,
+   "slots": {
+    "kraski": {
+     "old": {
+      "src": "layers/pano_kraski_old.webp",
+      "x": 332,
+      "y": 204,
+      "w": 353,
+      "h": 134
+     },
+     "empty": {
+      "src": "layers/pano_kraski_empty.webp",
+      "x": 326,
+      "y": 202,
+      "w": 365,
+      "h": 138
+     }
+    },
+    "posuda": {
+     "old": {
+      "src": "layers/pano_posuda_old.webp",
+      "x": 820,
+      "y": 222,
+      "w": 320,
+      "h": 115
+     }
+    },
+    "mebel": {
+     "old": {
+      "src": "layers/pano_mebel_old.webp",
+      "x": 1178,
+      "y": 207,
+      "w": 532,
+      "h": 128
+     },
+     "new_W3": {
+      "src": "layers/pano_mebel_new_W3.webp",
+      "x": 1174,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_YKt": {
+      "src": "layers/pano_mebel_new_YKt.webp",
+      "x": 1174,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_YRt": {
+      "src": "layers/pano_mebel_new_YRt.webp",
+      "x": 1174,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_YK": {
+      "src": "layers/pano_mebel_new_YK.webp",
+      "x": 1174,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     },
+     "new_Y": {
+      "src": "layers/pano_mebel_new_Y.webp",
+      "x": 1174,
+      "y": 206,
+      "w": 539,
+      "h": 129
+     }
+    },
+    "svet": {
+     "old": {
+      "src": "layers/pano_svet_old.webp",
+      "x": 1725,
+      "y": 205,
+      "w": 225,
+      "h": 132
+     },
+     "new_W3": {
+      "src": "layers/pano_svet_new_W3.webp",
+      "x": 1724,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_YKt": {
+      "src": "layers/pano_svet_new_YKt.webp",
+      "x": 1724,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_YRt": {
+      "src": "layers/pano_svet_new_YRt.webp",
+      "x": 1724,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_YK": {
+      "src": "layers/pano_svet_new_YK.webp",
+      "x": 1724,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     },
+     "new_Y": {
+      "src": "layers/pano_svet_new_Y.webp",
+      "x": 1724,
+      "y": 204,
+      "w": 227,
+      "h": 134
+     }
+    },
+    "santeh": {
+     "old": {
+      "src": "layers/pano_santeh_old.webp",
+      "x": 2045,
+      "y": 205,
+      "w": 210,
+      "h": 128
+     },
+     "new_W3": {
+      "src": "layers/pano_santeh_new_W3.webp",
+      "x": 2044,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_YKt": {
+      "src": "layers/pano_santeh_new_YKt.webp",
+      "x": 2044,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_YRt": {
+      "src": "layers/pano_santeh_new_YRt.webp",
+      "x": 2044,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_YK": {
+      "src": "layers/pano_santeh_new_YK.webp",
+      "x": 2044,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     },
+     "new_Y": {
+      "src": "layers/pano_santeh_new_Y.webp",
+      "x": 2044,
+      "y": 204,
+      "w": 212,
+      "h": 130
+     }
+    }
+   },
+   "gain": [
+    1.018,
+    1.018,
+    1.018
+   ],
+   "occ": {
+    "src": "layers/pano_occ.webp",
+    "x": 601,
+    "y": 144,
+    "w": 1703,
+    "h": 228
+   }
+  },
+  {
    "id": "wide",
    "label": "Справа, общий план с «Магнитом»",
    "note": "Реальное фото июля 2024",
