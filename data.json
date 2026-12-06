@@ -2,10 +2,6 @@
  "updated": "Макеты от 06.12.2026. Фото фасада 2024 года.",
  "colors": [
   {
-   "id": "W1",
-   "label": "Белый + красный"
-  },
-  {
    "id": "W3",
    "label": "Белый в красно-белой ленте"
   },
@@ -151,13 +147,6 @@
       "w": 532,
       "h": 128
      },
-     "new_W1": {
-      "src": "layers/front_mebel_new_W1.webp",
-      "x": 499,
-      "y": 206,
-      "w": 539,
-      "h": 129
-     },
      "new_W3": {
       "src": "layers/front_mebel_new_W3.webp",
       "x": 499,
@@ -202,13 +191,6 @@
       "w": 225,
       "h": 132
      },
-     "new_W1": {
-      "src": "layers/front_svet_new_W1.webp",
-      "x": 1049,
-      "y": 204,
-      "w": 227,
-      "h": 134
-     },
      "new_W3": {
       "src": "layers/front_svet_new_W3.webp",
       "x": 1049,
@@ -252,13 +234,6 @@
       "y": 205,
       "w": 210,
       "h": 128
-     },
-     "new_W1": {
-      "src": "layers/front_santeh_new_W1.webp",
-      "x": 1369,
-      "y": 204,
-      "w": 212,
-      "h": 130
      },
      "new_W3": {
       "src": "layers/front_santeh_new_W3.webp",
@@ -344,13 +319,6 @@
       "w": 235,
       "h": 138
      },
-     "new_W1": {
-      "src": "layers/wide_mebel_new_W1.webp",
-      "x": 511,
-      "y": 339,
-      "w": 231,
-      "h": 134
-     },
      "new_W3": {
       "src": "layers/wide_mebel_new_W3.webp",
       "x": 511,
@@ -395,13 +363,6 @@
       "w": 153,
       "h": 166
      },
-     "new_W1": {
-      "src": "layers/wide_svet_new_W1.webp",
-      "x": 747,
-      "y": 314,
-      "w": 149,
-      "h": 162
-     },
      "new_W3": {
       "src": "layers/wide_svet_new_W3.webp",
       "x": 747,
@@ -445,13 +406,6 @@
       "y": 279,
       "w": 229,
       "h": 204
-     },
-     "new_W1": {
-      "src": "layers/wide_santeh_new_W1.webp",
-      "x": 959,
-      "y": 281,
-      "w": 225,
-      "h": 200
      },
      "new_W3": {
       "src": "layers/wide_santeh_new_W3.webp",
@@ -504,199 +458,6 @@
    }
   },
   {
-   "id": "right",
-   "label": "Справа, ближе",
-   "note": "Реальное фото июля 2024",
-   "base": "img/base_right.jpg",
-   "W": 2000,
-   "H": 1000,
-   "slots": {
-    "kraski": {
-     "empty": {
-      "src": "layers/right_kraski_empty.webp",
-      "x": 118,
-      "y": 476,
-      "w": 119,
-      "h": 126
-     }
-    },
-    "posuda": {
-     "empty": {
-      "src": "layers/right_posuda_empty.webp",
-      "x": 267,
-      "y": 474,
-      "w": 161,
-      "h": 134
-     }
-    },
-    "mebel": {
-     "empty": {
-      "src": "layers/right_mebel_empty.webp",
-      "x": 430,
-      "y": 418,
-      "w": 447,
-      "h": 194
-     },
-     "new_W1": {
-      "src": "layers/right_mebel_new_W1.webp",
-      "x": 435,
-      "y": 420,
-      "w": 437,
-      "h": 191
-     },
-     "new_W3": {
-      "src": "layers/right_mebel_new_W3.webp",
-      "x": 435,
-      "y": 420,
-      "w": 437,
-      "h": 191
-     },
-     "new_YKt": {
-      "src": "layers/right_mebel_new_YKt.webp",
-      "x": 435,
-      "y": 420,
-      "w": 437,
-      "h": 191
-     },
-     "new_YRt": {
-      "src": "layers/right_mebel_new_YRt.webp",
-      "x": 435,
-      "y": 420,
-      "w": 437,
-      "h": 191
-     },
-     "new_YK": {
-      "src": "layers/right_mebel_new_YK.webp",
-      "x": 435,
-      "y": 420,
-      "w": 437,
-      "h": 191
-     },
-     "new_Y": {
-      "src": "layers/right_mebel_new_Y.webp",
-      "x": 435,
-      "y": 420,
-      "w": 437,
-      "h": 191
-     }
-    },
-    "svet": {
-     "empty": {
-      "src": "layers/right_svet_empty.webp",
-      "x": 880,
-      "y": 383,
-      "w": 287,
-      "h": 233
-     },
-     "new_W1": {
-      "src": "layers/right_svet_new_W1.webp",
-      "x": 883,
-      "y": 386,
-      "w": 281,
-      "h": 228
-     },
-     "new_W3": {
-      "src": "layers/right_svet_new_W3.webp",
-      "x": 883,
-      "y": 386,
-      "w": 281,
-      "h": 228
-     },
-     "new_YKt": {
-      "src": "layers/right_svet_new_YKt.webp",
-      "x": 883,
-      "y": 386,
-      "w": 281,
-      "h": 228
-     },
-     "new_YRt": {
-      "src": "layers/right_svet_new_YRt.webp",
-      "x": 883,
-      "y": 386,
-      "w": 281,
-      "h": 228
-     },
-     "new_YK": {
-      "src": "layers/right_svet_new_YK.webp",
-      "x": 883,
-      "y": 386,
-      "w": 281,
-      "h": 228
-     },
-     "new_Y": {
-      "src": "layers/right_svet_new_Y.webp",
-      "x": 883,
-      "y": 386,
-      "w": 281,
-      "h": 228
-     }
-    },
-    "santeh": {
-     "empty": {
-      "src": "layers/right_santeh_empty.webp",
-      "x": 1291,
-      "y": 331,
-      "w": 466,
-      "h": 296
-     },
-     "new_W1": {
-      "src": "layers/right_santeh_new_W1.webp",
-      "x": 1296,
-      "y": 335,
-      "w": 456,
-      "h": 289
-     },
-     "new_W3": {
-      "src": "layers/right_santeh_new_W3.webp",
-      "x": 1296,
-      "y": 335,
-      "w": 456,
-      "h": 289
-     },
-     "new_YKt": {
-      "src": "layers/right_santeh_new_YKt.webp",
-      "x": 1296,
-      "y": 335,
-      "w": 456,
-      "h": 289
-     },
-     "new_YRt": {
-      "src": "layers/right_santeh_new_YRt.webp",
-      "x": 1296,
-      "y": 335,
-      "w": 456,
-      "h": 289
-     },
-     "new_YK": {
-      "src": "layers/right_santeh_new_YK.webp",
-      "x": 1296,
-      "y": 335,
-      "w": 456,
-      "h": 289
-     },
-     "new_Y": {
-      "src": "layers/right_santeh_new_Y.webp",
-      "x": 1296,
-      "y": 335,
-      "w": 456,
-      "h": 289
-     }
-    }
-   },
-   "gain": [
-    0.827,
-    0.827,
-    0.827
-   ],
-   "occ": {
-    "src": "layers/right_occ.webp",
-    "x": 193,
-    "y": 307,
-    "w": 1102,
-    "h": 357
-   }
-  },
-  {
    "id": "left_wide",
    "label": "Слева, общий план с «Магнитом»",
    "note": "Фото марта 2024, баннеров ещё нет (слева висел баннер «Престиж»): баннеры 2024 года наложены по файлам печати",
@@ -736,13 +497,6 @@
       "y": 235,
       "w": 278,
       "h": 129
-     },
-     "new_W1": {
-      "src": "layers/left_wide_mebel_new_W1.webp",
-      "x": 789,
-      "y": 234,
-      "w": 282,
-      "h": 130
      },
      "new_W3": {
       "src": "layers/left_wide_mebel_new_W3.webp",
@@ -788,13 +542,6 @@
       "w": 96,
       "h": 114
      },
-     "new_W1": {
-      "src": "layers/left_wide_svet_new_W1.webp",
-      "x": 1072,
-      "y": 243,
-      "w": 96,
-      "h": 116
-     },
      "new_W3": {
       "src": "layers/left_wide_svet_new_W3.webp",
       "x": 1072,
@@ -838,13 +585,6 @@
       "y": 249,
       "w": 78,
       "h": 102
-     },
-     "new_W1": {
-      "src": "layers/left_wide_santeh_new_W1.webp",
-      "x": 1199,
-      "y": 248,
-      "w": 79,
-      "h": 104
      },
      "new_W3": {
       "src": "layers/left_wide_santeh_new_W3.webp",
@@ -897,196 +637,157 @@
    }
   },
   {
-   "id": "left_near",
-   "label": "Слева, от «Красок»",
-   "note": "Реальное фото июля 2024, вид вдоль фасада в сторону «Магнита»",
-   "base": "img/base_left_near.jpg",
-   "W": 2000,
-   "H": 1130,
+   "id": "left_magnit",
+   "label": "Слева, вид на «Магнит»",
+   "note": "Фото 24.03.2024, баннеров ещё нет: баннеры 2024 года наложены по файлам печати",
+   "base": "img/base_left_magnit.jpg",
+   "W": 1600,
+   "H": 720,
    "slots": {
-    "kraski": {
-     "empty": {
-      "src": "layers/left_near_kraski_empty.webp",
-      "x": 117,
-      "y": 210,
-      "w": 900,
-      "h": 721
-     }
-    },
-    "posuda": {
-     "empty": {
-      "src": "layers/left_near_posuda_empty.webp",
-      "x": 1103,
-      "y": 485,
-      "w": 247,
-      "h": 275
-     }
-    },
     "mebel": {
-     "empty": {
-      "src": "layers/left_near_mebel_empty.webp",
-      "x": 1352,
-      "y": 525,
-      "w": 178,
-      "h": 193
-     },
-     "new_W1": {
-      "src": "layers/left_near_mebel_new_W1.webp",
-      "x": 1353,
-      "y": 527,
-      "w": 176,
-      "h": 189
+     "old": {
+      "src": "layers/left_magnit_mebel_old.webp",
+      "x": 0,
+      "y": 273,
+      "w": 518,
+      "h": 283
      },
      "new_W3": {
-      "src": "layers/left_near_mebel_new_W3.webp",
-      "x": 1353,
-      "y": 527,
-      "w": 176,
-      "h": 189
+      "src": "layers/left_magnit_mebel_new_W3.webp",
+      "x": 0,
+      "y": 271,
+      "w": 524,
+      "h": 287
      },
      "new_YKt": {
-      "src": "layers/left_near_mebel_new_YKt.webp",
-      "x": 1353,
-      "y": 527,
-      "w": 176,
-      "h": 189
+      "src": "layers/left_magnit_mebel_new_YKt.webp",
+      "x": 0,
+      "y": 271,
+      "w": 524,
+      "h": 287
      },
      "new_YRt": {
-      "src": "layers/left_near_mebel_new_YRt.webp",
-      "x": 1353,
-      "y": 527,
-      "w": 176,
-      "h": 189
+      "src": "layers/left_magnit_mebel_new_YRt.webp",
+      "x": 0,
+      "y": 271,
+      "w": 524,
+      "h": 287
      },
      "new_YK": {
-      "src": "layers/left_near_mebel_new_YK.webp",
-      "x": 1353,
-      "y": 527,
-      "w": 176,
-      "h": 189
+      "src": "layers/left_magnit_mebel_new_YK.webp",
+      "x": 0,
+      "y": 271,
+      "w": 524,
+      "h": 287
      },
      "new_Y": {
-      "src": "layers/left_near_mebel_new_Y.webp",
-      "x": 1353,
-      "y": 527,
-      "w": 176,
-      "h": 189
+      "src": "layers/left_magnit_mebel_new_Y.webp",
+      "x": 0,
+      "y": 271,
+      "w": 524,
+      "h": 287
      }
     },
     "svet": {
-     "empty": {
-      "src": "layers/left_near_svet_empty.webp",
-      "x": 1530,
-      "y": 547,
-      "w": 53,
-      "h": 146
-     },
-     "new_W1": {
-      "src": "layers/left_near_svet_new_W1.webp",
-      "x": 1530,
-      "y": 549,
-      "w": 53,
-      "h": 142
+     "old": {
+      "src": "layers/left_magnit_svet_old.webp",
+      "x": 535,
+      "y": 343,
+      "w": 226,
+      "h": 173
      },
      "new_W3": {
-      "src": "layers/left_near_svet_new_W3.webp",
-      "x": 1530,
-      "y": 549,
-      "w": 53,
-      "h": 142
+      "src": "layers/left_magnit_svet_new_W3.webp",
+      "x": 533,
+      "y": 342,
+      "w": 230,
+      "h": 175
      },
      "new_YKt": {
-      "src": "layers/left_near_svet_new_YKt.webp",
-      "x": 1530,
-      "y": 549,
-      "w": 53,
-      "h": 142
+      "src": "layers/left_magnit_svet_new_YKt.webp",
+      "x": 533,
+      "y": 342,
+      "w": 230,
+      "h": 175
      },
      "new_YRt": {
-      "src": "layers/left_near_svet_new_YRt.webp",
-      "x": 1530,
-      "y": 549,
-      "w": 53,
-      "h": 142
+      "src": "layers/left_magnit_svet_new_YRt.webp",
+      "x": 533,
+      "y": 342,
+      "w": 230,
+      "h": 175
      },
      "new_YK": {
-      "src": "layers/left_near_svet_new_YK.webp",
-      "x": 1530,
-      "y": 549,
-      "w": 53,
-      "h": 142
+      "src": "layers/left_magnit_svet_new_YK.webp",
+      "x": 533,
+      "y": 342,
+      "w": 230,
+      "h": 175
      },
      "new_Y": {
-      "src": "layers/left_near_svet_new_Y.webp",
-      "x": 1530,
-      "y": 549,
-      "w": 53,
-      "h": 142
+      "src": "layers/left_magnit_svet_new_Y.webp",
+      "x": 533,
+      "y": 342,
+      "w": 230,
+      "h": 175
      }
     },
     "santeh": {
-     "empty": {
-      "src": "layers/left_near_santeh_empty.webp",
-      "x": 1587,
-      "y": 571,
-      "w": 44,
-      "h": 105
-     },
-     "new_W1": {
-      "src": "layers/left_near_santeh_new_W1.webp",
-      "x": 1587,
-      "y": 572,
-      "w": 44,
-      "h": 103
+     "old": {
+      "src": "layers/left_magnit_santeh_old.webp",
+      "x": 834,
+      "y": 363,
+      "w": 145,
+      "h": 137
      },
      "new_W3": {
-      "src": "layers/left_near_santeh_new_W3.webp",
-      "x": 1587,
-      "y": 572,
-      "w": 44,
-      "h": 103
+      "src": "layers/left_magnit_santeh_new_W3.webp",
+      "x": 834,
+      "y": 363,
+      "w": 145,
+      "h": 138
      },
      "new_YKt": {
-      "src": "layers/left_near_santeh_new_YKt.webp",
-      "x": 1587,
-      "y": 572,
-      "w": 44,
-      "h": 103
+      "src": "layers/left_magnit_santeh_new_YKt.webp",
+      "x": 834,
+      "y": 363,
+      "w": 145,
+      "h": 138
      },
      "new_YRt": {
-      "src": "layers/left_near_santeh_new_YRt.webp",
-      "x": 1587,
-      "y": 572,
-      "w": 44,
-      "h": 103
+      "src": "layers/left_magnit_santeh_new_YRt.webp",
+      "x": 834,
+      "y": 363,
+      "w": 145,
+      "h": 138
      },
      "new_YK": {
-      "src": "layers/left_near_santeh_new_YK.webp",
-      "x": 1587,
-      "y": 572,
-      "w": 44,
-      "h": 103
+      "src": "layers/left_magnit_santeh_new_YK.webp",
+      "x": 834,
+      "y": 363,
+      "w": 145,
+      "h": 138
      },
      "new_Y": {
-      "src": "layers/left_near_santeh_new_Y.webp",
-      "x": 1587,
-      "y": 572,
-      "w": 44,
-      "h": 103
+      "src": "layers/left_magnit_santeh_new_Y.webp",
+      "x": 834,
+      "y": 363,
+      "w": 145,
+      "h": 138
      }
     }
    },
    "gain": [
-    0.917,
-    0.917,
-    0.917
+    0.993,
+    0.993,
+    0.993
    ],
    "occ": {
-    "src": "layers/left_near_occ.webp",
-    "x": 902,
-    "y": 432,
-    "w": 728,
-    "h": 464
+    "src": "layers/left_magnit_occ.webp",
+    "x": 0,
+    "y": 229,
+    "w": 1001,
+    "h": 365
    }
   }
  ]
