@@ -2,7 +2,7 @@
   var $ = function (s) { return document.querySelector(s); };
   var SW = { W3: ['#fff', '#d11d28'], YKt: ['#ffdd00', '#111'], YRt: ['#ffdd00', '#d11d28'], YK: ['#ffdd00', '#111'], Y: ['#ffdd00', '#d11d28'] };
   var LET = { old: 'o', empty: 'e', 'new': 'n' }, UNLET = { o: 'old', e: 'empty', n: 'new' };
-  var D, state = { view: 'wide', color: 'YKt', slots: null, preset: 'p1' };
+  var D, state = { view: 'pano', color: 'YKt', slots: null, preset: 'p1' };
 
   fetch('data.json?v=4').then(function (r) { return r.json(); }).then(function (d) { D = d; init(); });
 
